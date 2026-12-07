@@ -65,3 +65,8 @@ border: 2px solid black;
         font-family: "Tiny5 Duo", sans-serif;
       
     }
+
+    #dir{
+        text-align: center;
+        border: 2px solid black;
+    }
